@@ -49,8 +49,7 @@ This class centers around a single semester-spanning project requiring continuou
 * 3 in-class exercises (15%)
 * 3 Individual prototypes (30%)
 * 3 Group Prototypes (30%)
-* 2 Iterative Prototypes (10%)
-* 1 Beta version (10%)
+* 2 Iterative Prototypes (20%)
 * Final game presentation (5%)
 Total: 105% (5% bonus points)
 
