@@ -59,10 +59,10 @@
 * _Assignment introduction: iterative prototyping_
 
 ### Session 11: 25th March
-* **Iterative Prototype 1 playtest** (5%)
+* **Iterative Prototype 1 playtest** (10%)
 
 ### Session 12: 1st April
-* **Iterative Prototype 2 playtest** (5%)
+* **Iterative Prototype 2 playtest** (10%)
 * _Assignment introduction: Project finalization_
 
 ### Session 13: 8th April
