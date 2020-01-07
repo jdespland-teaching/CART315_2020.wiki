@@ -66,4 +66,4 @@
 * _Assignment introduction: Project finalization_
 
 ### Session 13: 8th April
-* ** Final project presentations ** (5%)
+* **Final project presentations** (5%)
