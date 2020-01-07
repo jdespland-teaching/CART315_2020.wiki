@@ -2,34 +2,34 @@
 * Class intro and syllabus
 * Topic: Scoping
 * Tools demonstration
-** flickgame
-** twine
-** bitsy
-** construct 3
+  * flickgame
+  * twine
+  * bitsy
+  * construct 3
 * _Assignment introduction: Make a thing!_
 
 ### Session 2: 15th January
 * **Assignment presentations** (5%)
 * Intro to source control with Git & Github
 * _Unity basics 1:_ (5%)
-** Character controller
-** 3D space
-** Scene graph
+  * Character controller
+  * 3D space
+  * Scene graph
 
 ### Session 3: 22st January
 * Topic: Prototyping
 * _Unity basics 2:_ (5%)
-** The game loop
-** Input management
-** Collision detection
-** Physics, vector math
+  * The game loop
+  * Input management
+  * Collision detection
+  * Physics, vector math
 
 ### Session 4: 29th January
 * Topic: Playtesting
 * _Unity basics 3:_ (5%)
-** Probuilder & modeling
-** Shaders & lighting
-** Prefabs
+  * Probuilder & modeling
+  * Shaders & lighting
+  * Prefabs
 * _Assignment introduction: Prototypes and Game Journal_
 
 ### Session 5: 5th February
