@@ -79,35 +79,9 @@ Note that in order to use any of these labs or the equipment associated with the
 
 ### Emails
 
-If you contact me by email, in order for me to be able to quickly respond to you and also find our emails should I need to refer to them in the future, please use the following format for the subject line: Class nam + subject description.
-
+If you contact me by email, in order for me to be able to quickly respond to you and also find our emails should I need to refer to them in the future, please use the following format for the subject line: Class name + subject description.
 For example, “CART 315: Not able to hand in Prototype One due to hard drive crash.” 
-
-### What grades mean in a DCART context
-
-In order to achieve a level of consistency in what letter grades mean across all DCART classes, the faculty have adopted the following standards:
-
-A: Outstanding/Excellent
-
-The work is an outstanding interpretation of the assignment, demonstrating critical thinking, careful attention to detail and planning. Excellent in both content and form, it is well crafted, insightful, and surprising in its originality.
-
-B: Very Good
-
-The work demonstrates a strong interpretation of the assignment's requirements in concept, content and form. It would benefit from a more original approach, and/or formal refinements.
-
-C: Satisfactory
-
-The work demonstrates a sufficient interpretation, fulfilling the assignment’s basic requirements. However, some aspects of the development and outcome are missing or lack completion.
-
-D: Marginal Pass
-
-The work demonstrates a minimal interpretation of the assignment. 
-
-F: Fail
-
-The work does not fulfill the assignment’s requirements. 
-
 
 ### More information
 
-For more information about general class policy in DCART, please refer to the DCART syllabus.
+For more information about general class policy in DCART, please refer to the [DCART Syllabus](https://www.concordia.ca/content/dam/finearts/design/docs/DCART_Syllabus_2019%20Final.pdf)
