@@ -55,7 +55,7 @@ Grading criteria:
  * The project is complete, polished, and bug-free. 
 
 
-Additional notes:
+### Additional notes:
 * Students must participate in in-class playtests and test each other's games.
 * Your design journal should be uploaded your personal Github (as a wiki)
 * Your design journal should not include the word "fun", use another word to describe what you mean more precisely!
