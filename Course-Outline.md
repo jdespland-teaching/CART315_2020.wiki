@@ -80,6 +80,7 @@ Note that in order to use any of these labs or the equipment associated with the
 ### Emails
 
 If you contact me by email, in order for me to be able to quickly respond to you and also find our emails should I need to refer to them in the future, please use the following format for the subject line: Class name + subject description.
+
 For example, “CART 315: Not able to hand in Prototype One due to hard drive crash.” 
 
 ### More information
