@@ -32,7 +32,7 @@ Grading criteria:
 * Are the different prototypes exploring distinct design questions?
 
 ### 20% - 2 iterative prototypes
-Student groups will choose their single most succesful group prototype so far, to build upon it and create a finished game through iterative prototyping. Students will upload each iterative prototypes before in-class playtesting.
+Student groups will choose their single most succesful group prototype so far, to build upon it and create a finished game through iterative prototyping. Students will upload each iterative prototype before in-class playtesting.
 
 For each iterative prototype, the design journal must include:
 * thought process for how previous playtest results inform the additions and changes made to the project.
