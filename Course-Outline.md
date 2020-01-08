@@ -3,7 +3,8 @@ Location: EV 5.615 / EV 5.635
 Instructor: Joachim Despland-Lichtert  
 Email: joachimdespland@gmail.com  
 Office hours: Wednesday 2pm – 3pm, location EV6.705 (Please inform me beforehand and/or if you have a scheduling conflict)
-Wiki: https://github.com/jdespland-teaching/cart315_2019/wiki  
+
+Wiki: https://github.com/jdespland-teaching/cart315_2020/wiki  
 
 ### Description
 
