@@ -30,3 +30,17 @@ Grading criteria:
 * Relevance of the design question
 * Is the prototype built to find an answer the design question?
 * Are the different prototypes exploring distinct design questions?
+
+### 15% - 2 iterative prototypes
+Student groups will choose their single most succesful group prototype so far, to build upon it and create a finished game through iterative prototyping. Students will upload each iterative prototypes before in-class playtesting.
+
+For each iterative prototype, the design journal must include:
+* thought process for how previous playtest results inform the additions and changes made to the project.
+* design questions to be answered by the iterative prototype
+* notes from playesting
+* reflections on results of playtest
+Grading criteria
+* Are the design questions based on the results of previous playtests?
+* Relevance of design questions
+* Are the changes made to the project built to find an answer the design questions?
+
