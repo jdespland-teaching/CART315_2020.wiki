@@ -53,3 +53,8 @@ The design journal must include:
 
 Grading criteria:
  * The project is complete, polished, and bug-free. 
+
+
+Additional notes:
+* Students must participate in in-class playtests and test each other's games.
+* Your design journal should be uploaded your personal github wiki
