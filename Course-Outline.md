@@ -31,7 +31,7 @@ You are expected to:
   * Provide constructive feedback on the work of others.
   * Be respectful of the effort presenters have made.
   * Share your skills with your class mates.
-* Complete all of the assignments – they are not optional.
+* Complete all of the assignments.
 
 ### Course website
 
