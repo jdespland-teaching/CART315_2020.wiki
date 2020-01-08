@@ -84,4 +84,4 @@ For example, “CART 315: Not able to hand in Prototype One due to hard drive cr
 
 ### More information
 
-For more information about general class policy in DCART, please refer to the [DCART Syllabus](https://www.concordia.ca/content/dam/finearts/design/docs/DCART_Syllabus_2019%20Final.pdf)
+For more information about general class, attendance, and grading policy in DCART, please refer to the [DCART Syllabus](https://www.concordia.ca/content/dam/finearts/design/docs/DCART_Syllabus_2019%20Final.pdf)
