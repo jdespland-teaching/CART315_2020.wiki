@@ -45,7 +45,7 @@ Students should be aware that the class project will be highly dynamic and that 
 This class centers around a single semester-spanning project requiring continuous iterative development and testing, and therefore **students will be evaluated on their progress every week**.
 
 ### Evaluation Summary
-* 1 small scope introduction project (5%, pass/fail)
+* 1 limited scope introduction project (5%, pass/fail)
 * 3 in-class exercises (15%)
 * 3 Individual prototypes (30%)
 * 3 Group Prototypes (30%)
