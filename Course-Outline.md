@@ -35,7 +35,7 @@ You are expected to:
 
 ### Course website
 
-The website for CART 315 is this wiki! It will be our primary means of communication outside the classroom. I will post most things here (including details on lecture schedules, assignments, etc.). I will be posting grades to you via a separate Moodle.
+The website for CART 315 is this wiki! I will post most things here (including details on lecture schedules, assignments, etc.). I will be posting grades to you via a separate Moodle.
 
 ### Structure
 This class will take you through the pre-production and development of a single full game project from beginning to end, using rapid prototyping and iterative design methods, the Unity game engine and C# language.
