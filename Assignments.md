@@ -35,13 +35,21 @@ Grading criteria:
 Student groups will choose their single most succesful group prototype so far, to build upon it and create a finished game through iterative prototyping. Students will upload each iterative prototype before in-class playtesting.
 
 For each iterative prototype, the design journal must include:
-* thought process for how previous playtest results inform the additions and changes made to the project.
-* design questions to be answered by the iterative prototype
-* notes from playesting
-* reflections on results of playtest
+* Thought process for how previous playtest results inform the additions and changes made to the project.
+* Design questions to be answered by the iterative prototype
+* Notes from playesting
+* Reflections on results of playtest
 
 Grading criteria
-* Are the design questions based on the results of previous playtests?
+* Are the changes to each prototype based on the results of previous playtests?
 * Relevance of design questions
 * Are the changes made to the project built to find an answer the design questions?
 
+### 5% - final game presentation
+After both iterative prototypes, students will create a final version of the game. The project must be published as a WebGL build or executable. A final class presentation of the completed game project, including final bug fixes. A volunteer from the class will play the game during the presentation.
+
+The design journal must include:
+* Thought process for how playtest results from iterative prototyping inform the final fixes made to the project.
+
+Grading criteria:
+ * The project is complete, polished, and bug-free. 
