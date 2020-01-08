@@ -63,6 +63,7 @@
 
 ### Session 12: 1st April
 * **Iterative Prototype 2 playtest** (10%)
+* Making executable builds in Unity
 * _Assignment introduction: Project finalization_
 
 ### Session 13: 8th April
