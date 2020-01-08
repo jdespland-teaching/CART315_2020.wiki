@@ -2,10 +2,10 @@
 * Class intro and syllabus
 * Topic: Scoping
 * Tools demonstration
-  * flickgame
-  * twine
-  * bitsy
-  * construct 3
+  * [Flickgame](https://www.flickgame.org/)
+  * [Twine](https://twinery.org/)
+  * [Bitsy](https://ledoux.itch.io/bitsy/)
+  * [Construct 3](https://www.construct.net/)
 * _Assignment introduction: Make a thing!_
 
 ### Session 2: 15th January
