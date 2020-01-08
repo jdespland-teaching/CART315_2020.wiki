@@ -24,6 +24,7 @@ For each group prototype, the design journal must include:
 * design question to be answered by the prototype
 * notes from playtesting
 * reflection on result of playtest
+
 Grading criteria:
 * is the design question and prototype based on the results of the individual prototype playtests?
 * relevance of the design question
