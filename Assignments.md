@@ -57,4 +57,4 @@ Grading criteria:
 
 Additional notes:
 * Students must participate in in-class playtests and test each other's games.
-* Your design journal should be uploaded your personal github wiki
+* Your design journal should be uploaded your personal Github (as a wiki)
