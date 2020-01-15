@@ -11,3 +11,19 @@
 * Unity learning resources:
   * [Unity Learn](https://learn.unity.com/)
   * [Brackeys Youtube Channel](https://www.youtube.com/user/Brackeys)
+
+* Example Unity Games
+  * [BernBand](https://gamejolt.com/games/bernband/34864)
+  * [Subway Adventure](https://www.increpare.com/2015/08/subway-adventure/)
+  * [Diaries of a Spaceport Janitor](https://store.steampowered.com/app/436500/Diaries_of_a_Spaceport_Janitor/)
+  * [Bewitching Revolution](https://colestia.itch.io/a-bewitching-revolution)
+  * [Engare](https://store.steampowered.com/app/415170/Engare/)
+  * [Goblet Grotto](http://harmonyzone.org/GobletGrotto.html)
+  * [Joy Exhibition](https://www.freegameplanet.com/joy-exhibition-full-game-download/)
+  * [Palmystery](https://palgal.itch.io/palmystery)
+  * [Mu Cartographer](https://titouanmillet.itch.io/mu-cartographer)
+  * [Orchids to Dusk](https://polclarissou.itch.io/orchids-to-dusk)
+  * [Outer Wilds](https://www.epicgames.com/store/en-US/product/outerwilds/home)
+  * [Subway Adventure](https://www.increpare.com/2015/08/subway-adventure/)
+  * [Wavefunction Collapse](https://marian42.itch.io/wfc)
+  * [Untitled Goose Game](https://goose.game/)
