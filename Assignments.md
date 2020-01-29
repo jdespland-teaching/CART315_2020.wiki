@@ -9,6 +9,7 @@ Students will upload their prototype to github before in-class playtesting.
 
 For each prototype, the design journal must include:
 * Design question to be answered by the prototype
+* List of questions for playtesters
 * Notes from playtesting and reflection on result of playtest
 
 Grading criteria: 
@@ -22,6 +23,7 @@ Students will form teams of 2 to 3, and each student in the team will choose the
 For each group prototype, the design journal must include:
 * Thought process for how previous playtest results from individual prototypes inform the design of the prototype
 * Design question to be answered by the prototype
+* List of questions for playtesters
 * Notes from playtesting
 * Reflection on result of playtest
 
@@ -37,6 +39,7 @@ Student groups will choose their single most succesful group prototype so far, t
 For each iterative prototype, the design journal must include:
 * Thought process for how previous playtest results inform the additions and changes made to the project.
 * Design questions to be answered by the iterative prototype
+* List of questions for playtesters
 * Notes from playesting
 * Reflections on results of playtest
 
