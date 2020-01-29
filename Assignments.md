@@ -13,7 +13,7 @@ For each prototype, the design journal must include:
 
 Grading criteria: 
 * Relevance of the design question
-* Is the prototype built to find an answer the design question?
+* Is the prototype built to find an answer to the design question?
 * Are the different prototypes exploring distinct design questions?
 
 ### 30% - 3 team prototypes + design journal entries
@@ -28,7 +28,7 @@ For each group prototype, the design journal must include:
 Grading criteria:
 * Is the design question and prototype based on the results of the individual prototype playtests?
 * Relevance of the design question
-* Is the prototype built to find an answer the design question?
+* Is the prototype built to find an answer to the design question?
 * Are the different prototypes exploring distinct design questions?
 
 ### 20% - 2 iterative prototypes
@@ -43,7 +43,7 @@ For each iterative prototype, the design journal must include:
 Grading criteria
 * Are the changes to each prototype based on the results of previous playtests?
 * Relevance of design questions
-* Are the changes made to the project built to find an answer the design questions?
+* Are the changes made to the project built to find an answer to the design questions?
 
 ### 5% - final game presentation
 After both iterative prototypes, students will create a final version of the game. The project must be published as a WebGL build or executable. A final class presentation of the completed game project, including final bug fixes. A volunteer from the class will play the game during the presentation.
