@@ -67,6 +67,7 @@ Grading criteria:
 * Developer:
   * Give simple instructions (controls for example) only at the start.
   * Do not tell the player what to do! (Important! Even if the player asks!)
-  * You can ask questions to the player while they are playing
+  * Do not explain yourself or be defensive
+  * Keep some time at the end to ask questions
 * Playtester:
   * Try to say what's going through your head and share your train of thought as you play.
