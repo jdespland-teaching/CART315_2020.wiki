@@ -9,7 +9,7 @@ Students will upload their prototype to github before in-class playtesting.
 
 For each prototype, the design journal must include:
 * Design question to be answered by the prototype
-* List of questions for playtesters
+* Survey for playtesters
 * Notes from playtesting and reflection on result of playtest
 
 Grading criteria: 
