@@ -62,3 +62,11 @@ Grading criteria:
 * Students must participate in in-class playtests and test each other's games.
 * Your design journal should be uploaded your personal Github (as a wiki)
 * Your design journal should not include the word "fun", use another word to describe what you mean more precisely!
+
+### How to do a playtest:
+* Developer:
+  * Give simple instructions (controls for example) only at start.
+  * Do not tell the player what to do! (Important!)
+  * You can ask questions to the player
+* Playtester:
+  * Try to say what's going through your head and share your train of thought as you play.
