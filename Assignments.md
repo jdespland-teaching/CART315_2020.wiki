@@ -65,8 +65,8 @@ Grading criteria:
 
 ### How to do a playtest:
 * Developer:
-  * Give simple instructions (controls for example) only at start.
+  * Give simple instructions (controls for example) only at the start.
   * Do not tell the player what to do! (Important!)
-  * You can ask questions to the player
+  * You can ask questions to the player while they are playing
 * Playtester:
   * Try to say what's going through your head and share your train of thought as you play.
