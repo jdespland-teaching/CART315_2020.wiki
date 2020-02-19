@@ -71,3 +71,10 @@ Grading criteria:
   * Keep some time at the end to ask questions
 * Playtester:
   * Try to say what's going through your head and share your train of thought as you play.
+
+### Basic teamwork workflow
+1) Fetch & Pull latest version of project from Github repo
+2) Open project in unity and make changes
+3) Make sure changes are saved (close unity or save + save project)
+4) Commit & push changes
+5) Resolve any conflicts either by reverting your changes or discarding team's changes (right clicking on change in github desktop)
