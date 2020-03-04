@@ -33,3 +33,5 @@
   * [Getting Over It](http://www.foddy.net/2017/09/getting-over-it/)
   * [Untitled Goose Game](https://goose.game/)
   * [Fractured Minds](https://store.steampowered.com/app/688740/Fractured_Minds/)
+  * [Terra Nil](https://vfqd.itch.io/terra-nil)
+  * [Haunted PS1 Demo Disc](https://hauntedps1.itch.io/demodisc2020)
