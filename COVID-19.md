@@ -1,10 +1,10 @@
 * The due date for the current assignment (group prototype 3) is being pushed back to April 1st. Some of the requirements for this assignment and following ones are now different, and these changes are described in the following points.
 
 * Playtesting will happen remotely from now on. This is not ideal, but a way to work around the situation. Here is how it will work:
-** Student projects must be uploaded by the Wednesday they are due, before 8:30am.
-** Projects must use the latest version of Unity, or, if that is impossible, be hosted online as a WebGL build.
-** Students have until midnight on the same Wednesday to playtest all projects by the other teams, and leave feedback.
-** Time spent in-game when testing is not required to be over 7 minutes for each project.
+ * Student projects must be uploaded by the Wednesday they are due, before 8:30am.
+ * Projects must use the latest version of Unity, or, if that is impossible, be hosted online as a WebGL build.
+ * Students have until midnight on the same Wednesday to playtest all projects by the other teams, and leave feedback.
+ * Time spent in-game when testing is not required to be over 7 minutes for each project.
 
 * To submit a project and share it with others, teams will create an "issue" post on the github for the class: https://github.com/jdespland-teaching/CART315_2020/issues before 8:30am the day it is due. This post should contain:
 ** A link to the GitHub repository where the project is hosted, and to the WebGL build if there is one.
