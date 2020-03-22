@@ -1,4 +1,4 @@
-# NOTE: Some of the information here is outdated. See the [COVID-19 changes] page for details
+# NOTE: Some of the information here is outdated. See the [COVID-19 changes](COVID-19 changes) page for details
 
 ### Session 1: 8th January
 * Class intro and syllabus
