@@ -1,3 +1,6 @@
+# NOTE: Some of the information here is outdated. See the [COVID-19-changes](COVID-19-changes) page for details
+
+
 ### 5% - Limited scope introduction project: Make a thing! (pass/fail)
 Students will be introduced to a variety of accessible game-making tools and given one week to work on a limited scope project of their choice, then present their work in class.
 
