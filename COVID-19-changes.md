@@ -6,6 +6,7 @@
    * Students have until **midnight on the same Wednesday **to playtest the 3 projects by the other teams you are assigned to as a tester, and leave feedback.
    * Time spent in-game when testing is not required to be over 7 minutes for each project.
    * Find which team you are assigned to as a tester here: https://github.com/jdespland-teaching/CART315_2020/wiki/Teams-to-testers-matching.
+
 When downloading a project, you don't need to use a git client such as GitHub Desktop to do it, you can simply navigate to the "code" tab of the repository and click on the "clone or download" button, then choose the "download ZIP" option to download the entire project as a zip file. You can then open it in Unity (for example by opening one of the scene files).
 
 * To submit a project and share it with others, teams will create an "issue" post on the github for the class: https://github.com/jdespland-teaching/CART315_2020/issues **before 8:30am the day it is due**. This post should contain:
