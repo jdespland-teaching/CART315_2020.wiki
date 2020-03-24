@@ -1,6 +1,6 @@
 If one of the teams you are assigned to did not submit an prototype, pick any other one whose project to test.
 
-Team ChaNatSol (Charly, Nat, Sol)
+### Team ChaNatSol (Charly, Nat, Sol)
 * William
 * Macey
 * Alex
@@ -9,7 +9,7 @@ Team ChaNatSol (Charly, Nat, Sol)
 * Liane
 * Harout
 
-Team Woe (William L'eriger & Joe Kirelos)
+### Team Woe (William L'eriger & Joe Kirelos)
 * Charly
 * Sol
 * Hazel
@@ -17,7 +17,7 @@ Team Woe (William L'eriger & Joe Kirelos)
 * Tiffany
 * Liane
 
-Team Macey, Hazel, Eugene
+### Team Macey, Hazel, Eugene
 * Charly
 * William
 * Alex
@@ -25,7 +25,7 @@ Team Macey, Hazel, Eugene
 * Melissa
 * Gordon
 
-Team Alex and Hao (Alexandra Melançon & Phuong Hao Nguyen)
+### Team Alex and Hao (Alexandra Melançon & Phuong Hao Nguyen)
 * Charly
 * William
 * Hazel
@@ -33,7 +33,7 @@ Team Alex and Hao (Alexandra Melançon & Phuong Hao Nguyen)
 * Melissa
 * Liane
 
-Team "I don't what number I don't know what name" (Tiffany Chenn & Liu-WenYue)
+### Team "I don't what number I don't know what name" (Tiffany Chenn & Liu-WenYue)
 * Nat
 * Joe
 * Hazel
@@ -41,7 +41,7 @@ Team "I don't what number I don't know what name" (Tiffany Chenn & Liu-WenYue)
 * Madison
 * Melissa
 
-Team TheMuffinWilds (Madison Hunt & Gordon Gray)
+### Team TheMuffinWilds (Madison Hunt & Gordon Gray)
 * Nat
 * Joe
 * Eugene
@@ -49,7 +49,7 @@ Team TheMuffinWilds (Madison Hunt & Gordon Gray)
 * Sam
 * Harout
 
-Team Melissa and Sam 
+### Team Melissa and Sam 
 * Nat
 * Joe
 * Eugene
@@ -57,7 +57,7 @@ Team Melissa and Sam
 * Madison
 * Harout
 
-Liane's team
+### Liane's team
 * Sol
 * Macey
 * Eugene
@@ -65,7 +65,7 @@ Liane's team
 * Madison
 * Sam
 
-Harout's team
+### Harout's team
 * Sol
 * Macey
 * Eugene
