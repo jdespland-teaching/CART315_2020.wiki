@@ -6,8 +6,8 @@ If one of the teams you are assigned to did not submit an prototype, pick any ot
 * Alex
 * WenYue
 * Gordon
-* Liane
 * Harout
+* Eugene
 
 ### Team Woe (William L'eriger & Joe Kirelos)
 * Charly
@@ -15,7 +15,9 @@ If one of the teams you are assigned to did not submit an prototype, pick any ot
 * Hazel
 * Alex
 * Tiffany
-* Liane
+* 
+* Macey
+* WenYue
 
 ### Team Macey, Hazel, Eugene
 * Charly
@@ -31,7 +33,9 @@ If one of the teams you are assigned to did not submit an prototype, pick any ot
 * Hazel
 * Tiffany
 * Melissa
-* Liane
+* 
+* Sol
+* Madison
 
 ### Team "I don't what number I don't know what name" (Tiffany Chenn & Liu-WenYue)
 * Nat
@@ -40,6 +44,7 @@ If one of the teams you are assigned to did not submit an prototype, pick any ot
 * Hao
 * Madison
 * Melissa
+* Sam
 
 ### Team TheMuffinWilds (Madison Hunt & Gordon Gray)
 * Nat
@@ -56,14 +61,6 @@ If one of the teams you are assigned to did not submit an prototype, pick any ot
 * Hao
 * Madison
 * Harout
-
-### Liane's team
-* Sol
-* Macey
-* Eugene
-* WenYue
-* Madison
-* Sam
 
 ### Harout's team
 * Sol
