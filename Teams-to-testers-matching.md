@@ -13,18 +13,19 @@ If one of the teams you are assigned to did not submit an prototype, pick any ot
 * Macey
 * Alex
 * WenYue
-* Gordon
 * Harout
 * Eugene
+* Hazel
+
 
 ### Team Macey, Hazel, Eugene
 * William
 * Charly
 * Sol
-* Hazel
 * Alex
 * Tiffany
 * WenYue
+* Gordon
 
 ### Team Alex and Hao (Alexandra Melançon & Phuong Hao Nguyen)
 * Macey
