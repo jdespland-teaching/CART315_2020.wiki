@@ -15,7 +15,6 @@ If one of the teams you are assigned to did not submit an prototype, pick any ot
 * Hazel
 * Alex
 * Tiffany
-* 
 * Macey
 * WenYue
 
@@ -33,7 +32,6 @@ If one of the teams you are assigned to did not submit an prototype, pick any ot
 * Hazel
 * Tiffany
 * Melissa
-* 
 * Sol
 * Madison
 
