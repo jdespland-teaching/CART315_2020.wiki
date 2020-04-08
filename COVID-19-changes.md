@@ -25,10 +25,10 @@ The reflection in your design journal should be based on this feedback you get f
 * All assignments are pushed back 2 weeks after their original due dates:
    * Team Prototype 3 is now due April 1st
    * Iterative Prototype 1 is now due April 8th
-   * Iterative Prototype 2 is now due April 15th
+   * Iterative Prototype 2 is now due April 15th (now optional, see next point)
    * Final Projects are now due April 22nd (now optional, see next point)
 
-* The final project presentation assignment (previously worth 5%) is now optional. The two iterative prototypes (previously worth 20%) **now count for 25% **to compensate. This is because, after pushing everything forward, the final assignment would now be due 2 weeks after the original end of classes. I highly encourage you however to finalize your project and fix the issues you'll find when playtesting Iterative Prototype 2, and I'll try to organize some kind of streaming solution for showcasing every team's final project to the class.
+* Iterative Prototype 2 (previously worth 10%) and the final project presentation assignment (previously worth 5%) are now optional and count for bonus points (15% and 5%, respectively). I highly encourage you however to complete the playtests and then finalize your project and fix the issues you'll find when playtesting Iterative Prototype 2, as I will be organizing some kind of solution to showcase your projects.
 
 * Any course material from me will always be shared by email from now on.
 
