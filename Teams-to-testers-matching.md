@@ -16,6 +16,7 @@ If one of the teams you are assigned to did not submit an prototype, pick any ot
 * Nat
 * Eugene
 * Hao
+* Charly
 * Macey
 
 ### Team Macey, Hazel, Eugene
@@ -43,7 +44,6 @@ If one of the teams you are assigned to did not submit an prototype, pick any ot
 * Alex
 * Gordon
 * Eugene
-* Charly
 
 
 ### Team TheMuffinWilds (Madison Hunt & Gordon Gray)
